@@ -1,1 +1,2 @@
-{"id":"q1","prompt":"What is MFA?","reference":"Multi-factor authentication adds another verification factor."}\n{"id":"q2","prompt":"How do I reset a password?","reference":"Use the approved password-reset flow."}\n
+{"id":"q1","prompt":"What is MFA?","reference":"Multi-factor authentication adds another verification factor."}
+{"id":"q2","prompt":"How do I reset a password?","reference":"Use the approved password-reset flow."}
